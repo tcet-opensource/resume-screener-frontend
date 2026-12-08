@@ -64,15 +64,18 @@ const Navbar = () => {
                   key={index}
                   className="text-[#E4E7EC] transition-all duration-500 hover:bg-[#475467] hover:text-[#E0EAFF] px-2 py-1 rounded-md text-md font-medium"
                   href={link.link}
-                  target={link.newtab ? "_blank" : ""}>
+                  target={link.newtab ? "_blank" : undefined}
+                  rel={link.newtab ? "noopener noreferrer" : undefined}>
                   {link.title}
                 </a>
               ))}
 
               <div className="!ml-8 border-2 border-[#475467] rounded-lg">
-                <button className="inline-flex items-center text-[#E0EAFF] border-1 border-white py-1 px-2 focus:outline-none rounded md:mt-0 hover:bg-[#475467] hover:text-[#E0EAFF] text-base 2xl:text-lg">
-                  <a href="/#installation">Get Started</a>
-                </button>
+                <a
+                  href="/#get-started"
+                  className="inline-flex items-center text-[#E0EAFF] border-1 border-white py-1 px-2 focus:outline-none rounded md:mt-0 hover:bg-[#475467] hover:text-[#E0EAFF] text-base 2xl:text-lg">
+                  Get Started
+                </a>
               </div>
             </div>
           </div>
@@ -96,12 +99,14 @@ const Navbar = () => {
               <a
                 key={index}
                 className="text-center cursor-pointer text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium"
-                href={link.link}>
+                href={link.link}
+                target={link.newtab ? "_blank" : undefined}
+                rel={link.newtab ? "noopener noreferrer" : undefined}>
                 {link.title}
               </a>
             ))}
             <a
-              href="/Get Started"
+              href="/#get-started"
               className="text-center cursor-pointer text-[#E0EAFF] hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">
               Get Started
             </a>
