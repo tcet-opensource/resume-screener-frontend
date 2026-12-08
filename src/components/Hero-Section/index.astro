@@ -2,7 +2,7 @@
 import data from "./data";
 ---
 
-<div class="bg-[#0C1030] w-full  flex flex-col items-center relative ">
+<div id="Home" class="bg-[#0C1030] w-full  flex flex-col items-center relative ">
     <div class=" mt-10 z-20">
         {
             data.map((ele, index) => (
@@ -19,12 +19,22 @@ import data from "./data";
             ))
         }
         <div class=" flex flex-col sm:flex-row text-white  items-center justify-center gap-6 mt-4">
-            <div class=" bg-[#6938EF] inline-flex items-center justify-center w-auto  rounded-md px-4 py-2 text-base  leading-6 text-white  border border-transparent  md:w-auto hover:bg-[#6340c3]">
-                <button class="">Resumer Screener tool</button>
-            </div>
-            <div class=" bg-[#FFFFFF29] w-auto px-4 py-2 flex items-center justify-center rounded-md hover:bg-[#ffffff17] ">
-                <button><a href="https://github.com/tcet-opensource/resume-screener/issues" target="_blank">Contribute</a></button>
-            </div>
+            <a
+                href="https://github.com/tcet-opensource/resume-screener"
+                target="_blank"
+                rel="noopener noreferrer"
+                class=" bg-[#6938EF] inline-flex items-center justify-center w-auto  rounded-md px-4 py-2 text-base  leading-6 text-white  border border-transparent  md:w-auto hover:bg-[#6340c3]"
+            >
+                Resume Screener Tool
+            </a>
+            <a
+                href="https://github.com/tcet-opensource/resume-screener/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+                class=" bg-[#FFFFFF29] w-auto px-4 py-2 flex items-center justify-center rounded-md hover:bg-[#ffffff17] "
+            >
+                Contribute
+            </a>
         </div>
         <div class="mt-16 lg:w-full md:w-full px-4 ">
             <div style="background:linear-gradient(145.2deg, rgba(255, 255, 255, 0.065) 13.28%, rgba(255, 255, 255, 0.1) 87.52%);" class=" p-3 rounded-lg border-b-0">
